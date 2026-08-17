@@ -1,4 +1,5 @@
 
+
 # QR Code Generator with Logo
 
 This package provides a simple yet powerful tool for generating QR codes with custom logos embedded. You can easily create QR codes for your URLs with added branding using this package.
@@ -21,7 +22,7 @@ To generate QR codes with logos, you can use the provided command-line interface
 qrg <logo> <url> <suffix> <count> [-o OUTPUT]
 ```
 
-<logo>: Path to the logo image file. The image must be in PNG format and have dimensions of 130px by 90px.
+<logo>: Path to the logo image file. The image will be resized to a width of 130px, preserving its aspect ratio.
 <url>: Base URL to which the suffix will be added to generate the QR codes.
 <suffix>: Suffix to add to the base URL. This suffix will be appended to the base URL for each QR code generated.
 <count>: Number of QR codes to generate.
